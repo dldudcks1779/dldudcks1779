@@ -1,16 +1,16 @@
 # 이영찬 <sub>Young Chan Lee</sub>
 
-생각을코딩하다 대표, 모두의연구소 강사. AI와 소프트웨어를 가르치고 문서 편집기와 IoT 기기를 만듭니다.
+생각을코딩하다 대표, 모두의연구소 강사. AI와 소프트웨어를 가르치고 PDF 편집기와 데이터 대시보드를 만듭니다.
 
 [이력서](https://dldudcks1779.github.io/) · [전체 이력](https://dldudcks1779.github.io/history.html) · [기술 블로그](https://blog.naver.com/dldudcks1779) · [아롯 YouTube](https://www.youtube.com/@ar-ot)
 
 ## 프로젝트
 
-**[마인드 한글](https://github.com/dldudcks1779/mind-hangle)**  
-Windows와 macOS에서 HWP·HWPX 파일을 편집하는 앱입니다. rhwp Studio를 기반으로 원본 보호, 로컬 복구, 문서 비교 기능을 개선했습니다. [배포 버전](https://github.com/dldudcks1779/mind-hangle/releases/latest)
+**[KOICA 평가 대시보드](https://koica-dashboard.web.app/)** · 2026년 12월 출시  
+KOICA 사업의 평가 결과와 교훈, 환류과제를 국가·분야·연도별로 비교할 수 있습니다.
 
-**[소형 노트북 제작](https://github.com/dldudcks1779/starbucks-laptop)**  
-LattePanda 보드에 디스플레이와 키보드를 연결했습니다. 아두이노가 측정한 배터리 잔량을 Python으로 받아 Windows 작업 표시줄에 표시했습니다. [제작 영상](https://www.youtube.com/watch?v=sObPySG9LdM)
+**[mind-pdf](https://mind-pdf.web.app/)** · 2026년 6월 출시  
+브라우저에서 PDF 본문을 수정하고 스캔한 문서의 글자를 인식하거나 서명을 추가할 수 있습니다.
 
 ## 강의와 연구
 
