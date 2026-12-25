@@ -5,6 +5,8 @@
 
 [포트폴리오와 연락처](https://dldudcks1779.github.io/)　·　[생각을코딩하다 블로그](https://blog.naver.com/dldudcks1779)　·　[아롯 YouTube](https://www.youtube.com/@ar-ot)
 
+[![자율주행 로봇, 직접 만든 노트북, 행동 인식 연구와 회로 기판](work.svg)](https://dldudcks1779.github.io/#work)
+
 ## 직접 만든 것들
 
 **[마인드 한글](https://github.com/dldudcks1779/mind-hangle)**  
